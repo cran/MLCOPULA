@@ -26,13 +26,7 @@ copulaPredict <- function(X,model){
   }
   
   for (i in 1:nclass) {
-    den.marg <- switch (model[[i]]$distribution,
-                        'normal' =   join.normal(X,
-                                                 mu = model[[i]]$den$mu,
-                                                 sd = model[[i]]$den$sd),
-                        'kernel' = join.kernel(X, 
-                                               den = model[[i]]$den$kernel)
-    )
+    den.marg <- join.marginal(X,model[[i]]$den)
     
     join.cop <- switch (cop,
                         'frank' = join.frank(theta = model[[i]]$copula$theta,
@@ -66,10 +60,9 @@ copulaPredict <- function(X,model){
     prob[,i] <- den.marg$den + join.cop
   }
 
-  predict <- apply(prob, 1, which.max) - 1
-  predict <- as.factor(predict)
-  levels(predict) <- model$levels
   prob <- t(apply(prob, 1, sfmx))
+  colnames(prob) <- model$levels
+  predict <- colnames(prob)[apply(prob, 1, which.max)]
   value <- list(prob = prob, class = predict)
   return(value)
 }

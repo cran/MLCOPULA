@@ -7,7 +7,7 @@
 copulaClassifier(
   X,
   y,
-  distribution = "kernel",
+  distribution = NULL,
   copula = "frank",
   weights = "likelihood",
   graph_model = "tree",
@@ -21,7 +21,7 @@ copulaClassifier(
 
 \item{y}{a vector of size \eqn{n}, with the classes to predict.}
 
-\item{distribution}{Marginal distribution to be used: "normal" or "kernel", by default kernel.}
+\item{distribution}{Marginal distribution to be used: "normal" or "kernel", if it is NULL, a normality test is performed. By default, NULL}
 
 \item{copula}{Either a character or a string vector with the name of the copula to be used:
 "amh", "clayton", "frank", "gaussian", "grid", "gumbel", "independent" and "joe", by default "frank".

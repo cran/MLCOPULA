@@ -29,9 +29,12 @@
 #' table(y_cod,y_pred)
 #' @export
 
-copulaClassifier = function(X, y, distribution = 'kernel', copula = 'frank',
+copulaClassifier = function(X, y, distribution = NULL, copula = 'frank',
                           weights = "likelihood", graph_model = "tree",
                           k = 7, m = 7, method_grid = "ml"){
+  if(dim(X)[2] == 2){
+    graph_model = "tree"
+  }
   cop <- copula
   X <- as.data.frame(X)
   y_cod <- as.factor(y)
