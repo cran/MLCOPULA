@@ -1,4 +1,4 @@
-e421aac72555fa1ff2baecaed59607ca *DESCRIPTION
+938aca16d2b65195c4ec52ea213be1e5 *DESCRIPTION
 beee570119654612e0cc4fe0a88970a3 *NAMESPACE
 c518b5b123e8d533576335a394bd7a0c *R/aux_mi_report.R
 8b5a6c5037633e44a340e6498c4d05e2 *R/build_weights.R
@@ -56,7 +56,7 @@ e28a8855e589f5c52e2364227a661d35 *R/train_mixture.R
 c695d63d017183b39a9b8b2890b32846 *R/train_normal.R
 bcafe519caddee8db382e33f81b11259 *R/tsp_chain.R
 2ced2aefe2096763d8278edb1497a11e *README.md
-9d5d57306c989a862d29353812d857e7 *build/partial.rdb
+6af8e7644a2c366a25339b1923c9a048 *build/partial.rdb
 fb676122dd778498236f5cfbd848a14b *man/classification_report.Rd
 3eed3941dab4d5646a1261c8396bb38e *man/copulaClassifier.Rd
 8f400b687d629e0cc0f13151be926f8a *man/copulaPredict.Rd
